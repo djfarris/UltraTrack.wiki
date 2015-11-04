@@ -1,5 +1,5 @@
 ## System Requirements ##
-Standalone versions of the application were created with the Matlab compiler in Matlab R2015a. Versions for use on MacOS and Windows platforms are available
+Standalone versions of the application were created with the Matlab compiler in Matlab R2015a. Versions for use on MacOS and Windows platforms are available in the [releases](https://github.com/djfarris/UltraTrack/releases) section of this repository.The standalone versions require Matlab Runtime to be installed and this program is packaged in the installers for UltraTrack. To run the source code you will require Matlab software including the Image Processing Toolbox. UltraTrack has been most extensively tested with release 2015a but should work with prior releases, although we have experienced some graphics issues running UltraTrack with R2014a and b. To use the supplemental video conversion Matlab script (TVD_2_MAT.m) you will require EchoWave II software (Telemed, Lithuania).  
 
 
 ## Installation ##
