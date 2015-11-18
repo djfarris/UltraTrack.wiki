@@ -3,4 +3,4 @@ Standalone versions of the application were created with the Matlab compiler in 
 
 
 ## Installation ##
-To install the standalone applications, simply download the installer for the latest [release](https://github.com/djfarris/UltraTrack/releases), run the standard or web installer and follow any prompts. To use the web installer you must be connected to the internet. 
+To install the standalone applications, first download the installer for the latest [release](https://github.com/djfarris/UltraTrack/releases) and extract the files from the zip folder. Then run the installer from the file "MyAppinstaller_web" located in the "for_redistribution" folder and follow any prompts (you must be connected to the internet to run the installer). 
